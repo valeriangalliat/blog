@@ -4,7 +4,19 @@ tweet: https://x.com/valeriangalliat/status/1440401250927857668
 
 # Vercel custom log drain (dump HTTP traffic for free on a Vercel app)
 With Google Cloud free tier and nginx shenanigans  
-September 21, 2021
+September 21, 2021 | Updated on December 26, 2026
+
+<div class="note">
+
+**Update:** this doesn't work anymore, sorry! Vercel
+[made log drains generally available in May 2024](https://vercel.com/changelog/log-drains-are-now-generally-available),
+and started requiring Pro or Enterprise and billing log drains for new
+users of this integration, so there was no point anymore.
+
+You can now [configure your own log drain](https://vercel.com/docs/drains/reference/logs)
+directly in the Vercel dashboard if you're Pro or Enterprise.
+
+</div>
 
 In the [previous post](free-static-hosting-server-side-analytics.md), we
 compared the different services providing free static website hosting,
@@ -20,8 +32,8 @@ article, I'll show you how.
 which contains the full code for a working integration that allows you
 to manage arbitrary log drains!
 
-I also give you the link to the [live integration that I use for myself](https://vercel.com/integrations/custom-log-drain),
-and you can use it too!
+~~I also give you the link to the live integration that I use for myself,
+and you can use it too!~~
 
 Otherwise, if you're interested in the underlying implementation, read
 on.

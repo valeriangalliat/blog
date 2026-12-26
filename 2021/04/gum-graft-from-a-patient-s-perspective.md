@@ -390,7 +390,7 @@ and vegetables to keep a healthier diet.
 
 <div class="note">
 
-**Edit:** definitely, eating whole bananas was not only long and painful
+**Update:** definitely, eating whole bananas was not only long and painful
 but this kind of thing made my palate plaster fall off too early and
 resulted in high pain.
 
@@ -448,7 +448,7 @@ only one side. Sad.
 
 <div class="note">
 
-**Edit:** after a month I was eating pizza happily without needing a
+**Update:** after a month I was eating pizza happily without needing a
 fork and knife 😋 and after 2 or 3 months I was back to biting in fat
 nasty burgers. 💪
 

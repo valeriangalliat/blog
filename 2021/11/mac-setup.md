@@ -3,11 +3,11 @@ tweet: https://x.com/valeriangalliat/status/1461136814400577537
 ---
 
 # How I set up a new Mac
-November 17, 2021
+November 17, 2021 | Updated on November 3, 2026
 
 <div class="note">
 
-**Note:** updated August 1, 2026 with Tahoe and more scripting.
+**Update:** I added Tahoe and more scripting on August 1, 2026.
 
 </div>
 

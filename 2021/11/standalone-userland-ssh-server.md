@@ -3,7 +3,7 @@ tweet: https://x.com/valeriangalliat/status/1458282446659653634
 ---
 
 # Standalone userland SSH server
-November 9, 2021
+November 9, 2021 | Updated on May 3, 2022
 
 I guess I have pretty unusual software needs sometimes. I've been
 wanting to spawn a one-off SSH server on one of my computers so that I
@@ -18,7 +18,7 @@ Turns out with a simple `sshd_config`, [this is possible](https://sourceware.org
 
 <div class="note">
 
-**Edit:** this is now automated in a easy to use Git repository,
+**Update:** this is now automated in a easy to use Git repository,
 [go check it out](https://github.com/valeriangalliat/sshd-on-the-go)!
 
 </div>

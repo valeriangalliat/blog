@@ -1,5 +1,5 @@
 # Google OAuth from a CLI application
-February 25, 2021
+February 25, 2021 | Updated on March 19, 2023
 
 <div class="note">
 

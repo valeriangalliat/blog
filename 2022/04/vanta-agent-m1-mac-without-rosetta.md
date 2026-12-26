@@ -1,5 +1,5 @@
 # Install the Vanta agent on a M1 Mac without Rosetta (and more)
-April 30, 2022
+April 30, 2022 | Updated on March 16, 2023
 
 <div class="note">
 

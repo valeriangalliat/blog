@@ -4,7 +4,7 @@ tweet: https://x.com/valeriangalliat/status/1441563191557849090
 
 # Elixir, Ecto and Heroku Postgres: unverified SSL certificates
 Or attempting to trace warnings with Erlang  
-September 24, 2021
+September 24, 2021 | Updated on February 3, 2023
 
 This one took me a bit of time to sort out so I figured I'd write a blog
 post about it in case it can help someone else.
@@ -131,7 +131,7 @@ config :myapp, MyApp.Repo,
 
 <div class="note">
 
-**Edit:** it was brought to my attention that just two months after I
+**Update:** it was brought to my attention that just two months after I
 wrote this post, Erlang/OTP [introduced](https://github.com/erlang/otp/commit/0557d0a6ff123ca80358bf6737ff4c3f3853793d)
 a better [solution](https://www.erlang.org/doc/man/ssl.html#type-client_verify_type)
 for this. Now:

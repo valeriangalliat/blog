@@ -32,7 +32,7 @@
       <div class="content">
 <h1>Elixir, Ecto and Heroku Postgres: unverified SSL certificates</h1>
 <p class="tagline">Or attempting to trace warnings with Erlang</p>
-<p class="date">September 24, 2021</p>
+<p class="date">September 24, 2021 | Updated on February 3, 2023</p>
       </div>
     </div>
   </header>
@@ -129,7 +129,7 @@ specifically for my Ecto repository to have a log level of <code>:error</code>:<
   <span class="hljs-symbol">ssl_opts:</span> [<span class="hljs-symbol">log_level:</span> <span class="hljs-symbol">:error</span>]
 </code></pre>
 <div class="note">
-<p><strong>Edit:</strong> it was brought to my attention that just two months after I
+<p><strong>Update:</strong> it was brought to my attention that just two months after I
 wrote this post, Erlang/OTP <a href="https://github.com/erlang/otp/commit/0557d0a6ff123ca80358bf6737ff4c3f3853793d">introduced</a>
 a better <a href="https://www.erlang.org/doc/man/ssl.html#type-client_verify_type">solution</a>
 for this. Now:</p>

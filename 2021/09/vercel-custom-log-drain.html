@@ -12,7 +12,7 @@
   <link rel="icon" href="/favicon.ico">
   <meta property="og:title" content="Vercel custom log drain (dump HTTP traffic for free on a Vercel app) | CodeJam">
   <meta property="og:site_name" content="CodeJam">
-  <meta property="og:description" content="With Google Cloud free tier and nginx shenanigans. In the previous post, we compared the different services providing free static website hosting, and their options to access server-side web analytics or raw HTTP logs.">
+  <meta property="og:description" content="With Google Cloud free tier and nginx shenanigans. Update: this doesn’t work anymore, sorry! Vercel made log drains generally available in May 2024, and started requiring Pro or Enterprise and billing log drains for new users of this integration, so there was no point anymore.">
   <meta property="og:image" content="https://www.codejam.info/img/profile.jpg">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@valeriangalliat">
@@ -32,11 +32,19 @@
       <div class="content">
 <h1>Vercel custom log drain (dump HTTP traffic for free on a Vercel app)</h1>
 <p class="tagline">With Google Cloud free tier and nginx shenanigans</p>
-<p class="date">September 21, 2021</p>
+<p class="date">September 21, 2021 | Updated on December 26, 2026</p>
       </div>
     </div>
   </header>
   <div class="content">
+<div class="note">
+<p><strong>Update:</strong> this doesn’t work anymore, sorry! Vercel
+<a href="https://vercel.com/changelog/log-drains-are-now-generally-available">made log drains generally available in May 2024</a>,
+and started requiring Pro or Enterprise and billing log drains for new
+users of this integration, so there was no point anymore.</p>
+<p>You can now <a href="https://vercel.com/docs/drains/reference/logs">configure your own log drain</a>
+directly in the Vercel dashboard if you’re Pro or Enterprise.</p>
+</div>
 <p>In the <a href="free-static-hosting-server-side-analytics.html">previous post</a>, we
 compared the different services providing free static website hosting,
 and their options to access server-side web analytics or raw HTTP logs.</p>
@@ -47,8 +55,8 @@ article, I’ll show you how.</p>
 <p><strong>Note:</strong> if you’re in a rush, go straight to the <a href="https://github.com/valeriangalliat/vercel-custom-log-drain">GitHub repo</a>
 which contains the full code for a working integration that allows you
 to manage arbitrary log drains!</p>
-<p>I also give you the link to the <a href="https://vercel.com/integrations/custom-log-drain">live integration that I use for myself</a>,
-and you can use it too!</p>
+<p><s>I also give you the link to the live integration that I use for myself,
+and you can use it too!</s></p>
 <p>Otherwise, if you’re interested in the underlying implementation, read
 on.</p>
 </div>
